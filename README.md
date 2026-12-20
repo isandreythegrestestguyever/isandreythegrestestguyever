@@ -22,7 +22,7 @@
 ## About
 
 
-I'm Andrey. I'm into quantitative analysis and macroeconomics, especially how they connect to day trading and intraday price action. i'm a good coder
+I'm andrey
 
 
 - 💬 **Discord:** `gtt3`
