@@ -4,7 +4,7 @@
 # Hey, I'm Andrey 👋
 
 
-### Quantitative analysis · Macro · Intraday Trader
+### Im a very good trader and I trade orderflow
 
 
 
